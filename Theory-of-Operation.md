@@ -8,7 +8,8 @@ Each Qwiic RF has three important Addresses: RF Address, Sync Word, and Paired A
 
 Each packet that is received using the Qwiic RF has the following construction:
 
-<start>
+\<start\>
+
 * 1 byte Sequential Packet ID
 * 1 byte Origin Address
 * 1 byte Destination Address
@@ -17,7 +18,8 @@ Each packet that is received using the Qwiic RF has the following construction:
 * 1 byte Reliable Send Indicator / Checksum
 * 1 byte Reported Payload Length
 * 32 byte (maximum) Payload (type String)
-<end>
+
+\<end\>
 
 ## .send() vs .sendReliable()
 
