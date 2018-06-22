@@ -36,3 +36,4 @@ In order to pair two radios, you must first connect them to the same Qwiic bus. 
 During the pairing operation, the Qwiic RF that initiated the pairing operation randomly generates two RF Addresses and a Sync Word, it then assumes control of the Qwiic bus and scans for other Qwiic RF boards by requesting the contents of a known static register. Once the other Qwiic RF board is found, the initiator sets the RF Address, Sync Word and Pairing Address of its new partner. The pairing operation is over when the pairing status LED turns off. The entire process should take less than 3 seconds.
 
 * [Function Reference](https://github.com/sparkfun/SparkFun_QwiicRF_Library/wiki/Function-Reference)
+* [Hardware Notes](https://github.com/sparkfun/SparkFun_QwiicRF_Library/wiki/Hardware-Notes)
