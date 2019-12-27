@@ -31,7 +31,7 @@ During a .sendReliable() operation a simple checksum is generated from the paylo
 
 The Qwiic RF implements a primitive pairing function for convenience. Paired radios agree on a random shared Sync Word and exchange randomly generated RF Addresses. Once two radios are paired, messages can be sent between them by calling the .send() function without an address argument. 
 
-In order to pair two radios, you must first connect them to the same Qwiic bus. They must be powered but it is important that the bus is not busy to avoid contention. Press the pairing button on either of the boards and a pairing status LED will turn on to indicate that pairing is underway. 
+In order to pair two radios, you must first connect them to the same Qwiic bus. They must be powered but it is important that the bus is not busy to avoid contention. Press (*\*and hold*) the pairing button on either of the boards and a pairing status LED will turn on to indicate that pairing is underway. (*\*Continue to hold the pair button until the process is complete.*)
 
 During the pairing operation, the Qwiic RF that initiated the pairing operation randomly generates two RF Addresses and a Sync Word, it then assumes control of the Qwiic bus and scans for other Qwiic RF boards by requesting the contents of a known static register. Once the other Qwiic RF board is found, the initiator sets the RF Address, Sync Word and Pairing Address of its new partner. The pairing operation is over when the pairing status LED turns off. The entire process should take less than 3 seconds.
 
